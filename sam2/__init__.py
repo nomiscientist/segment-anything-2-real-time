@@ -4,6 +4,7 @@
 # This source code is licensed under the license found in the
 # LICENSE file in the root directory of this source tree.
 
+import utils.session
 from hydra import initialize_config_module
 from hydra.core.global_hydra import GlobalHydra
 
